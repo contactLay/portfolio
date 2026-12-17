@@ -60,3 +60,14 @@ The e-label service page on the marketplace demo:
 ---
 
 Source code is private. Happy to walk through it on a call.
+
+## Inside the admin
+Signed-in screens with personal and customer data replaced by neutral placeholders.
+
+**Elabel wines dashboard**
+
+![Elabel wines dashboard](screenshots/inside/01-elabel-wines-dashboard.png)
+
+**Elabel 5 step wizard**
+
+![Elabel 5 step wizard](screenshots/inside/02-elabel-5-step-wizard.png)

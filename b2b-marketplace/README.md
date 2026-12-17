@@ -54,3 +54,66 @@ flowchart LR
 ---
 
 The product is not public yet, so there is no link or screenshot here. Source code is private. Happy to walk through it on a call.
+
+## Inside the product
+Signed-in screens with personal and customer data replaced by neutral placeholders.
+
+**Console dashboard**
+
+![Console dashboard](screenshots/inside/01-console-dashboard.png)
+
+**Console insights**
+
+![Console insights](screenshots/inside/02-console-insights.png)
+
+**Roles permissions matrix**
+
+![Roles permissions matrix](screenshots/inside/03-roles-permissions-matrix.png)
+
+**Console rfq pipeline board**
+
+![Console rfq pipeline board](screenshots/inside/04-console-rfq-pipeline-board.png)
+
+**Console payouts board**
+
+![Console payouts board](screenshots/inside/05-console-payouts-board.png)
+
+**Console compliance triage**
+
+![Console compliance triage](screenshots/inside/06-console-compliance-triage.png)
+
+**Console ai ask and rag**
+
+![Console ai ask and rag](screenshots/inside/07-console-ai-ask-and-rag.png)
+
+**Buyer rfq portfolio**
+
+![Buyer rfq portfolio](screenshots/inside/08-buyer-rfq-portfolio.png)
+
+**Buyer rfq detail line items**
+
+![Buyer rfq detail line items](screenshots/inside/09-buyer-rfq-detail-line-items.png)
+
+**Buyer quote comparison**
+
+![Buyer quote comparison](screenshots/inside/10-buyer-quote-comparison.png)
+
+**Compare award meat scoring**
+
+![Compare award meat scoring](screenshots/inside/11-compare-award-meat-scoring.png)
+
+**Compare award line bids**
+
+![Compare award line bids](screenshots/inside/12-compare-award-line-bids.png)
+
+**Rfq builder project types**
+
+![Rfq builder project types](screenshots/inside/13-rfq-builder-project-types.png)
+
+**Rfq builder 5 step wizard**
+
+![Rfq builder 5 step wizard](screenshots/inside/14-rfq-builder-5-step-wizard.png)
+
+**Buyer workspace ask laytech assistant**
+
+![Buyer workspace ask laytech assistant](screenshots/inside/15-buyer-workspace-ask-laytech-assistant.png)
