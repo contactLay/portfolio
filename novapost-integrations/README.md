@@ -12,7 +12,7 @@ Three pieces of work around one courier:
 2. **novapost.info**: a landing page for businesses in Chisinau that want free parcel pickup from their office, with a tariff calculator and an office map, in four languages.
 3. **Staff app**: a Telegram Mini App and bot for the team of a courier franchise office: shifts, check-in and parcel scanning.
 
-The same courier API also runs on the [Doina Vin shop](../doinavin-shop/).
+The Laravel module is documented class by class in [laravel-courier-module](../laravel-courier-module/). The same courier API also runs on the [Doina Vin shop](../doinavin-shop/).
 
 ## The problem
 
